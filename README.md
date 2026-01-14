@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Project Blueprint: Suprabha Electricals
 
-First, run the development server:
+## Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This document outlines the plan and features for the Suprabha Electricals single-page website. The goal is to create a modern, responsive, and visually appealing website that showcases the company's services, projects, and contact information.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Design and Style
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+*   **Theme:** Cherry red as the primary color.
+*   **Fonts:** A mix of modern and professional fonts will be used to create a clear visual hierarchy.
+*   **Iconography:** Icons will be used to enhance usability and visual appeal.
+*   **Responsiveness:** The website will be fully responsive and accessible on all devices.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Features
 
-## Learn More
+### 1.  **Single-Page Layout**
+    *   A single-page website with smooth scrolling navigation to the following sections:
+        *   Home (Hero Section)
+        *   About Us
+        *   Services
+        *   Projects (Gallery)
+        *   Testimonials
+        *   Contact Us
 
-To learn more about Next.js, take a look at the following resources:
+### 2.  **AI Chatbot**
+    *   A floating chatbot icon will be present on the page.
+    *   When clicked, it will open a chat window to answer user questions.
+    *   Initially, this will be a placeholder with a basic UI.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 3.  **Content**
+    *   **Business Name:** Suprabha Electricals
+    *   **Contact:** +91 9448075362, Suprabhaele@gmail.com
+    *   **Services:** Government electrical projects in Karnataka, India.
+    *   **Projects:** Showcase of projects like the Geological Survey of India Bangalore, CII Bangalore, and NIT Surathkal.
+    *   **Working Hours:** 10 AM to 6 PM.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Plan
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1.  **Project Restructure:** Convert the project from the `pages` directory to the `app` directory structure.
+2.  **Component Creation:** Create individual components for each section of the website.
+3.  **Styling:** Apply a global cherry-red theme and style each component using CSS Modules.
+4.  **Content Integration:** Populate the components with the provided business information.
+5.  **Chatbot Implementation:** Add a placeholder for the AI chatbot.
+6.  **Responsiveness:** Ensure the design is responsive across all screen sizes.
